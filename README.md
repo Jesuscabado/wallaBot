@@ -226,4 +226,10 @@ Cada prueba trabaja en una carpeta temporal vacía, con credenciales falsas y un
 
 ## Licencia
 
-Añade aquí la licencia que prefieras (por ejemplo, MIT).
+MIT License
+
+Copyright (c) 2026 Duredan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction...
